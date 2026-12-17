@@ -1,32 +1,32 @@
 {
   "station": "SBFZ",
   "source": "aviationweather.gov",
-  "fetched_at": "2026-12-16T18:51:14.333102Z",
+  "fetched_at": "2026-12-17T00:39:02.485382Z",
   "metar": {
     "icaoId": "SBFZ",
-    "receiptTime": "2026-12-16T17:51:13.501Z",
-    "obsTime": 1797444000,
-    "reportTime": "2026-12-16T18:00:00.000Z",
-    "temp": 32,
-    "dewp": 23,
-    "wdir": 100,
-    "wspd": 13,
+    "receiptTime": "2026-12-17T00:35:42.713Z",
+    "obsTime": 1797465600,
+    "reportTime": "2026-12-17T00:00:00.000Z",
+    "temp": 29,
+    "dewp": 25,
+    "wdir": 80,
+    "wspd": 10,
     "visib": "6+",
-    "altim": 1010,
+    "altim": 1012,
     "qcField": 0,
     "metarType": "METAR",
-    "rawOb": "METAR SBFZ 161800Z 10013KT 9999 FEW027 32/23 Q1010",
+    "rawOb": "METAR SBFZ 170000Z 08010KT 9999 BKN019 29/25 Q1012",
     "lat": -3.776,
     "lon": -38.533,
     "elev": 32,
     "name": "Fortaleza/Martins Intl, GO, BR",
-    "cover": "FEW",
+    "cover": "BKN",
     "clouds": [
       {
-        "cover": "FEW",
-        "base": 2700
+        "cover": "BKN",
+        "base": 1900
       }
     ],
-    "fltCat": "VFR"
+    "fltCat": "MVFR"
   }
 }
