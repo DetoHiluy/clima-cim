@@ -1,21 +1,21 @@
 {
   "station": "SBFZ",
   "source": "aviationweather.gov",
-  "fetched_at": "2026-12-17T00:39:02.485382Z",
+  "fetched_at": "2026-12-17T06:41:31.250152Z",
   "metar": {
     "icaoId": "SBFZ",
-    "receiptTime": "2026-12-17T00:35:42.713Z",
-    "obsTime": 1797465600,
-    "reportTime": "2026-12-17T00:00:00.000Z",
-    "temp": 29,
+    "receiptTime": "2026-12-17T05:53:17.653Z",
+    "obsTime": 1797487200,
+    "reportTime": "2026-12-17T06:00:00.000Z",
+    "temp": 28,
     "dewp": 25,
     "wdir": 80,
-    "wspd": 10,
+    "wspd": 4,
     "visib": "6+",
-    "altim": 1012,
+    "altim": 1010,
     "qcField": 0,
     "metarType": "METAR",
-    "rawOb": "METAR SBFZ 170000Z 08010KT 9999 BKN019 29/25 Q1012",
+    "rawOb": "METAR SBFZ 170600Z 08004KT 9999 BKN020 28/25 Q1010",
     "lat": -3.776,
     "lon": -38.533,
     "elev": 32,
@@ -24,7 +24,7 @@
     "clouds": [
       {
         "cover": "BKN",
-        "base": 1900
+        "base": 2000
       }
     ],
     "fltCat": "MVFR"
