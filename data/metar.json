@@ -1,27 +1,32 @@
 {
   "station": "SBFZ",
   "source": "aviationweather.gov",
-  "fetched_at": "2026-12-29T00:40:12.560759Z",
+  "fetched_at": "2026-12-29T07:43:55.218980Z",
   "metar": {
     "icaoId": "SBFZ",
-    "receiptTime": "2026-12-28T23:52:17.910Z",
-    "obsTime": 1798502400,
-    "reportTime": "2026-12-29T00:00:00.000Z",
+    "receiptTime": "2026-12-29T06:52:14.769Z",
+    "obsTime": 1798527600,
+    "reportTime": "2026-12-29T07:00:00.000Z",
     "temp": 28,
     "dewp": 24,
-    "wdir": 90,
-    "wspd": 6,
+    "wdir": 130,
+    "wspd": 8,
     "visib": "6+",
-    "altim": 1012,
+    "altim": 1010,
     "qcField": 0,
     "metarType": "METAR",
-    "rawOb": "METAR SBFZ 290000Z 09006KT CAVOK 28/24 Q1012",
+    "rawOb": "METAR SBFZ 290700Z 13008KT 080V150 9999 SCT020 28/24 Q1010",
     "lat": -3.776,
     "lon": -38.533,
     "elev": 32,
     "name": "Fortaleza/Martins Intl, GO, BR",
-    "cover": "CAVOK",
-    "clouds": [],
+    "cover": "SCT",
+    "clouds": [
+      {
+        "cover": "SCT",
+        "base": 2000
+      }
+    ],
     "fltCat": "VFR"
   }
 }
